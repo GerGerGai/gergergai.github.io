@@ -1,5 +1,5 @@
 // Replace with the verified public IMPACT URL before publishing both sites.
-const IMPACT_URL = '';
+const IMPACT_URL = 'https://gergergai.github.io/IMPACT/';
 const LOCAL_IMPACT_URL = 'http://127.0.0.1:8000/';
 const root = document.documentElement;
 const nav = document.getElementById('navigation');
